@@ -121,7 +121,6 @@ git sparse-checkout set tag36h11
 |---|---|
 | `AGENTS.md` | Agent instructions: project facts, commands, conventions, and the fork rules |
 | `CLAUDE.md` | Claude Code adapter: a single `@AGENTS.md` import |
-| `.gitmessage` | Commit format and workflow (`trunk-solo`, branch naming Variant C) |
 | `.gitattributes`, `.gitignore` | Line endings, binary markers, archive excludes, and ignore rules |
 | `.github/settings.yml` | Record of the GitHub About panel; GitHub does not read it, so apply changes by hand |
 
@@ -146,7 +145,6 @@ functionality.
 | Topic | Where |
 |---|---|
 | Agent instructions, fork rules, layout | [`AGENTS.md`](AGENTS.md) |
-| Commit format, workflow variants, branch naming, tags | [`.gitmessage`](.gitmessage) |
 | SVG converter options | `python3 tag_to_svg.py --help` |
 | Batch SVG converter options | `python3 scripts/tags_to_svg.py --help` |
 
@@ -154,7 +152,7 @@ functionality.
 
 Changes to the tag images or `tag_to_svg.py` belong upstream. Issues and pull
 requests about this fork's additions are welcome here; commit messages follow
-[`.gitmessage`](.gitmessage).
+[Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
 
 ## 🔗 Resources
 

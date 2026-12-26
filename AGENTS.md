@@ -51,14 +51,13 @@ There is no build and no test suite.
 
 ## Conventions
 
-- Commits and branching follow `.gitmessage` (see its `Workflow:` and
-  `Adopted:` lines).
-- The trunk is `master`, as upstream names it, on origin and locally.
-  `.gitmessage` says `main`: read every `main` there as `master`, with the
-  same rules (see the Trunk name note in `.gitmessage`). Never create a
-  `main` branch.
-- `.gitmessage` is normative for the repository's commit and merge
-  messages.
+- Trunk-based: commit directly to `master`; short-lived branches are optional.
+  Never force-push or rewrite `master`.
+- Commit messages follow
+  [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/), and
+  branch names follow [Conventional Branch](https://conventionalbranch.org/).
+- The trunk is `master`, as upstream names it, on origin and locally. Never
+  create a `main` branch.
 - `README.md` is canonical English; each translation
   (`docs/i18n/README.<locale>.md`) changes in the same change set. The
   front-page documents (README, and when added CONTRIBUTING,
@@ -92,8 +91,8 @@ conflicts with them.
   maintainers endorse it. Use no upstream logo or branding; link the upstream
   repository by name.
 - Sync from upstream through the `upstream` remote: `git fetch upstream`,
-  then `git merge --no-ff upstream/master` into `master`, with a merge
-  message that follows `.gitmessage`.
+  then `git merge --no-ff upstream/master` into `master`,
+  keeping git's own merge title.
 
 ## Layout
 

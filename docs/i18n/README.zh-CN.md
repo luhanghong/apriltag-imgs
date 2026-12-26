@@ -95,7 +95,6 @@ git sparse-checkout set tag36h11
 |---|---|
 | `AGENTS.md` | 智能体指令：项目信息、命令、约定和复刻规则 |
 | `CLAUDE.md` | Claude Code 适配器：仅一行 `@AGENTS.md` 导入 |
-| `.gitmessage` | 提交格式与工作流（`trunk-solo`，分支命名 Variant C） |
 | `.gitattributes`、`.gitignore` | 换行符、二进制标记、归档排除和忽略规则 |
 | `.github/settings.yml` | GitHub About 面板的记录；GitHub 不读取该文件，修改后需手动应用 |
 
@@ -118,13 +117,12 @@ git merge --no-ff upstream/master
 | 主题 | 位置 |
 |---|---|
 | 智能体指令、复刻规则、目录布局 | [`AGENTS.md`](../../AGENTS.md) |
-| 提交格式、工作流变体、分支命名、标签 | [`.gitmessage`](../../.gitmessage) |
 | SVG 转换器选项 | `python3 tag_to_svg.py --help` |
 | 批量 SVG 转换器选项 | `python3 scripts/tags_to_svg.py --help` |
 
 ## 🤝 参与贡献
 
-对标签图像或 `tag_to_svg.py` 的修改应提交到上游。欢迎就本复刻新增的内容在此提交 issue 和拉取请求；提交信息遵循 [`.gitmessage`](../../.gitmessage)。
+对标签图像或 `tag_to_svg.py` 的修改应提交到上游。欢迎就本复刻新增的内容在此提交 issue 和拉取请求；提交信息遵循 [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)。
 
 ## 🔗 相关资源
 
