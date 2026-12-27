@@ -68,6 +68,9 @@ There is no build and no test suite.
   website, topics). GitHub does not read it: change the file first, then
   apply it on GitHub by hand; a change made on GitHub is copied back into the
   file.
+- `.github/rulesets/master.json` records the live GitHub ruleset that blocks
+  force pushes to and deletion of `master`, with no bypass for anyone. GitHub
+  does not read it: change the file and the live ruleset together.
 
 ## Fork rules
 
