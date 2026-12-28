@@ -96,7 +96,6 @@ git sparse-checkout set tag36h11
 | `AGENTS.md` | 智能体指令：项目信息、命令、约定和复刻规则 |
 | `CLAUDE.md` | Claude Code 适配器：仅一行 `@AGENTS.md` 导入 |
 | `.gitattributes`、`.gitignore` | 换行符、二进制标记、归档排除和忽略规则 |
-| `.github/settings.yml` | GitHub About 面板的记录；GitHub 不读取该文件，修改后需手动应用 |
 
 发布归档和 GitHub 的 ZIP 下载不包含这些智能体与 git 元数据。
 

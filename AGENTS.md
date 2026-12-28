@@ -61,16 +61,11 @@ There is no build and no test suite.
 - `README.md` is canonical English; each translation
   (`docs/i18n/README.<locale>.md`) changes in the same change set. The
   front-page documents (README, and when added CONTRIBUTING,
-  CODE_OF_CONDUCT, SECURITY), their translations, the header images in
-  `.github/assets/`, and the settings record `.github/settings.yml` are
-  maintained together. README files may use emoji and non-English text.
-- `.github/settings.yml` records the GitHub "About" panel (description,
-  website, topics). GitHub does not read it: change the file first, then
-  apply it on GitHub by hand; a change made on GitHub is copied back into the
-  file.
-- `.github/rulesets/master.json` records the live GitHub ruleset that blocks
-  force pushes to and deletion of `master`, with no bypass for anyone. GitHub
-  does not read it: change the file and the live ruleset together.
+  CODE_OF_CONDUCT, SECURITY), their translations, and the header images in
+  `.github/assets/` are maintained together. README files may use emoji and
+  non-English text.
+- A ruleset on GitHub blocks force pushes to and deletion of `master`, with no
+  bypass for anyone.
 
 ## Fork rules
 

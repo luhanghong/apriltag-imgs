@@ -122,7 +122,6 @@ git sparse-checkout set tag36h11
 | `AGENTS.md` | Agent instructions: project facts, commands, conventions, and the fork rules |
 | `CLAUDE.md` | Claude Code adapter: a single `@AGENTS.md` import |
 | `.gitattributes`, `.gitignore` | Line endings, binary markers, archive excludes, and ignore rules |
-| `.github/settings.yml` | Record of the GitHub About panel; GitHub does not read it, so apply changes by hand |
 
 Release archives and GitHub's ZIP download leave out this agent and git
 metadata.
